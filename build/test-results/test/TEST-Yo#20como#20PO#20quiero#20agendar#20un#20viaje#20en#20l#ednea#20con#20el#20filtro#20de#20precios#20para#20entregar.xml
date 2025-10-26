@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Yo como PO quiero agendar un viaje en línea con el filtro de precios para entregar" tests="8" skipped="0" failures="0" errors="0" timestamp="2025-10-26T20:11:08" hostname="QV-5269" time="77.802">
+  <properties/>
+  <testcase name="Validar la cantidad de pasajeros y fechas al momento de realizar un filtro" classname="Yo como PO quiero agendar un viaje en línea con el filtro de precios para entregar" time="20.146"/>
+  <testcase name="Validar filtro por destino correctamente" classname="Yo como PO quiero agendar un viaje en línea con el filtro de precios para entregar" time="2.944"/>
+  <testcase name="Validar el precio total a pagar deacuerdo con la cantidad de pasajeros y el precio del destino #1" classname="Yo como PO quiero agendar un viaje en línea con el filtro de precios para entregar" time="23.769"/>
+  <testcase name="Validar el precio total a pagar deacuerdo con la cantidad de pasajeros y el precio del destino #2" classname="Yo como PO quiero agendar un viaje en línea con el filtro de precios para entregar" time="15.334"/>
+  <testcase name="Validar la correcta compra exitosa con datos validos #1" classname="Yo como PO quiero agendar un viaje en línea con el filtro de precios para entregar" time="18.559"/>
+  <testcase name="Validar la correcta compra exitosa con datos validos #2" classname="Yo como PO quiero agendar un viaje en línea con el filtro de precios para entregar" time="20.034"/>
+  <testcase name="Validar filtro color del planeta visitado" classname="Yo como PO quiero agendar un viaje en línea con el filtro de precios para entregar" time="0.058"/>
+  <testcase name="Validar el cargado exitoso de las imagenes en la pagina" classname="Yo como PO quiero agendar un viaje en línea con el filtro de precios para entregar" time="0.046"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[oct 26, 2025 3:11:12 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+oct 26, 2025 3:11:12 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 141
+WARNING: Unable to find CDP implementation matching 141
+oct 26, 2025 3:11:12 P. M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 141.0.7390.108. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.28.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+oct 26, 2025 3:11:12 P. M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 141.0.7390.108. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.28.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+</testsuite>

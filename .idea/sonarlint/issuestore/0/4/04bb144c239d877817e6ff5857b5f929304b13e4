@@ -1,0 +1,58 @@
+
+c
+java:S11923"FDefine a constant instead of duplicating this literal "month" 4 times.(®şÂø8â»˜Æ¡3
+r	java:S117!"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(øü‹¾ıÿÿÿÿ8ã»˜Æ¡3
+r	java:S117!"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(øü‹¾ıÿÿÿÿ8ã»˜Æ¡3
+r	java:S117!"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(øü‹¾ıÿÿÿÿ8ã»˜Æ¡3
+r	java:S117!"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(øü‹¾ıÿÿÿÿ8ã»˜Æ¡3
+r	java:S117!"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(øü‹¾ıÿÿÿÿ8ã»˜Æ¡3
+r	java:S117""QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ßû‡›øÿÿÿÿ8ã»˜Æ¡3
+r	java:S117""QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ßû‡›øÿÿÿÿ8ã»˜Æ¡3
+r	java:S117""QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ßû‡›øÿÿÿÿ8ã»˜Æ¡3
+r	java:S117_"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(±¥Üşÿÿÿÿ8ã»˜Æ¡3
+r	java:S117_"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(±¥Üşÿÿÿÿ8ã»˜Æ¡3
+r	java:S117_"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(±¥Üşÿÿÿÿ8ÓšÆ¡3
+r	java:S117_"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(±¥Üşÿÿÿÿ8ÓšÆ¡3
+r	java:S117`"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ÔÜƒ°ùÿÿÿÿ8ã»˜Æ¡3
+r	java:S117`"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ÔÜƒ°ùÿÿÿÿ8ã»˜Æ¡3
+r	java:S117a"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ÅÆ—Üüÿÿÿÿ8ÓšÆ¡3
+r	java:S117a"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ÅÆ—Üüÿÿÿÿ8ÓšÆ¡3
+E
+java:S5411:"(Use a primitive boolean expression here.(İÎ•Æ8ä»˜Æ¡3
+J
+java:S5411@"(Use a primitive boolean expression here.(Çó€ïøÿÿÿÿ8å»˜Æ¡3
+J
+java:S5411C"(Use a primitive boolean expression here.(¾¨øúûÿÿÿÿ8å»˜Æ¡3
+J
+java:S5411I"(Use a primitive boolean expression here.(¾¨øúûÿÿÿÿ8å»˜Æ¡3
+l	java:S103!"KSplit this 129 characters long line (which is greater than 120 authorized).(øü‹¾ıÿÿÿÿ8ş»˜Æ¡3
+l	java:S103_"KSplit this 127 characters long line (which is greater than 120 authorized).(±¥Üşÿÿÿÿ8¤ÓšÆ¡3
+l	java:S103b"KSplit this 125 characters long line (which is greater than 120 authorized).(„šéÛÿÿÿÿÿ8¤ÓšÆ¡3
+u	java:S116"TRename this field "TXT_FECHA" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ÍÓˆ—ùÿÿÿÿ8ÿ»˜Æ¡3
+t	java:S116"SRename this field "LBL_YEAR" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(µãùùúÿÿÿÿ8ÿ»˜Æ¡3
+u	java:S116"YRename this field "LBL_YEAR_VALOR" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(˜ãˆ8ÿ»˜Æ¡3
+n	java:S116"RRename this field "LBL_MES" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ÿê‚8ÿ»˜Æ¡3
+~	java:S116"bRename this field "LBL_SELECCION_MES_MENOR" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ÏÉÖÁ8ÿ»˜Æ¡3
+ƒ	java:S116"bRename this field "LBL_SELECCION_MES_MAYOR" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(¸îÜüÿÿÿÿ8ÿ»˜Æ¡3
+s	java:S116"RRename this field "LBL_DIA" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(¤çäùÿÿÿÿ8ÿ»˜Æ¡3
+z	java:S116"^Rename this field "BTN_SELECCION_FECHA" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(¼óéı8ÿ»˜Æ¡3
+b	java:S107!"AConstructor has 9 parameters, which is greater than 7 authorized.(øü‹¾ıÿÿÿÿ8¼˜Æ¡3
+]	java:S107_"<Method has 9 parameters, which is greater than 7 authorized.(±¥Üşÿÿÿÿ8§ÓšÆ¡3
+o
+java:S3776/"RRefactor this method to reduce its Cognitive Complexity from 19 to the 15 allowed.(ñŸÍ©8„¼˜Æ¡3
+B
+java:S34577"%String contains no format specifiers.(˜ôˆ8†¼˜Æ¡3
+Z
+java:S1858:"="get" returns a string, there's no need to call "toString()".(İÎ•Æ8‡¼˜Æ¡3
+_
+java:S1858="="get" returns a string, there's no need to call "toString()".(Ãÿòëüÿÿÿÿ8‡¼˜Æ¡3
+_
+java:S1858@"="get" returns a string, there's no need to call "toString()".(Çó€ïøÿÿÿÿ8‡¼˜Æ¡3
+_
+java:S1858C"="get" returns a string, there's no need to call "toString()".(¾¨øúûÿÿÿÿ8ˆ¼˜Æ¡3
+_
+java:S1858I"="get" returns a string, there's no need to call "toString()".(¾¨øúûÿÿÿÿ8ˆ¼˜Æ¡3
+Z
+java:S1858Q"="get" returns a string, there's no need to call "toString()".(³¾¦8Š¼˜Æ¡3
+a
+java:S1858V"D"answeredBy" returns a string, there's no need to call "toString()".(úÈšõ8Š¼˜Æ¡3
